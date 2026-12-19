@@ -4,4 +4,4 @@
 - HansRF-XD
 
 ## Collaborator
-- HansRF
+- HansRF - UI/UX contributor
