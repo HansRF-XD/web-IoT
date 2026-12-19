@@ -1,7 +1,7 @@
 # Contributors
 
 ## Repository owner
-- Nama Akun Laptop 1
+- HansRF-XD
 
 ## Collaborator
-- Muhammad Raihan Fadhilah
+- HansRF - UI/UX contributor
